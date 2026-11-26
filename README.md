@@ -24,7 +24,6 @@ Python · TypeScript · React · Next.js · FastAPI · LangChain / LangGraph · 
 - **[fast-injection-detector](https://github.com/LeBASupreme/fast-injection-detector)** — CPU-optimized prompt-injection detector (DeBERTa-v3, ONNX, int8 quantization). *Work in progress.*
 - **[WW1 Remembrance Centre](https://github.com/LeBASupreme/WW1_Center)** — Full-stack website for the WW1 Remembrance Centre in Portsmouth (React, Node.js, PostgreSQL, Stripe).
 - **[InvoiceMe](https://github.com/LeBASupreme/InvoiceMe)** — Multi-tenant AI invoicing micro-SaaS, with an in-app assistant (React, Laravel, PostgreSQL).
-- **[Via Sana](https://github.com/LeBASupreme/app_via_sana)** — Practitioner/patient coordination app for a marathon prep pathway (Next.js, FastAPI, Supabase).
 - **[OnStage](https://github.com/LeBASupreme/OnStage)** — Event ticketing platform with Stripe payments, QR tickets and an organizer admin (React, Express).
 
 Personal site: [lebasupreme.github.io](https://lebasupreme.github.io)
