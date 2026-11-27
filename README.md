@@ -1,44 +1,124 @@
-# Aziz Ben Amor
+<p align="center">
+  <img src="./design/header.svg" width="100%" alt="Aziz Ben Amor — Full-stack and AI Engineer"/>
+</p>
 
-L3 student in Ingénierie et Numérique at **EFREI Paris**, graduating in June 2027.
+<p align="center">
+  <a href="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2800&pause=800&color=FFFFFF&background=0A0A0A&center=true&vCenter=true&width=720&height=36&lines=Full-stack+developer;AI+agents+builder;LLM+%26+agent+security">
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2800&pause=800&color=FFFFFF&background=0A0A0A&center=true&vCenter=true&width=720&height=36&lines=Full-stack+developer;AI+agents+builder;LLM+%26+agent+security" alt="Full-stack developer, AI agents builder, LLM and agent security"/>
+  </a>
+</p>
 
-I build full-stack products and AI agents, with a focus on **agent security** — prompt injection, tool-output guardrails, and secure MCP.
+<p align="center">
+  <a href="https://www.linkedin.com/in/aziz-ben-amor"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="40"/></a>
+  &nbsp;
+  <a href="https://lebasupreme.github.io"><img src="./assets/btn-website.svg" alt="Website" height="40"/></a>
+  &nbsp;
+  <a href="mailto:aziz.ben-amor@outlook.fr"><img src="./assets/btn-email.svg" alt="Email" height="40"/></a>
+  &nbsp;
+  <img src="./assets/btn-internship.svg" alt="Open to internships — April 2027, France" height="40"/>
+</p>
 
-**Looking for a 2–4 month internship in France from April 2027** (full-stack, AI engineering, or AI/agent security).
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt=""/>
+</p>
 
-## Stack
+<p align="center">
+  L3 student in Ingénierie et Numérique at <strong>EFREI Paris</strong>, graduating in June 2027.<br/>
+  I build full-stack products and AI agents, with a focus on <strong>agent security</strong> — prompt injection, tool-output guardrails, and secure MCP.<br/>
+  Looking for a <strong>2–4 month internship in France from April 2027</strong> (full-stack, AI engineering, or AI/agent security).
+</p>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt=""/>
+</p>
 
-Python · TypeScript · React · Next.js · FastAPI · LangChain / LangGraph · n8n · MCP · OAuth 2.1 · PostGIS · Docker
+<p align="center">
+  <img src="./assets/title-stack.svg" width="100%" alt="Stack"/>
+</p>
 
-## Featured projects
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,react,nextjs,fastapi,postgres,supabase,docker,githubactions,aws,linux&theme=dark&perline=11" alt="Python, TypeScript, React, Next.js, FastAPI, Postgres, Supabase, Docker, GitHub Actions, AWS, Linux"/>
+</p>
 
-- **[fast-injection-detector](https://github.com/LeBASupreme/fast-injection-detector)** — CPU-optimized prompt-injection detector (DeBERTa-v3, ONNX, int8 quantization). *Work in progress.*
-- **[WW1 Remembrance Centre](https://github.com/LeBASupreme/WW1_Center)** — Full-stack website for the WW1 Remembrance Centre in Portsmouth (React, Node.js, PostgreSQL, Stripe).
-- **[InvoiceMe](https://github.com/LeBASupreme/InvoiceMe)** — Multi-tenant AI invoicing micro-SaaS, with an in-app assistant (React, Laravel, PostgreSQL).
-- **[OnStage](https://github.com/LeBASupreme/OnStage)** — Event ticketing platform with Stripe payments, QR tickets and an organizer admin (React, Express).
+<p align="center">
+  <img src="./assets/chip-langchain.svg" alt="LangChain" height="28"/>
+  &nbsp;
+  <img src="./assets/chip-n8n.svg" alt="n8n" height="28"/>
+  &nbsp;
+  <img src="./assets/chip-postgis.svg" alt="PostGIS" height="28"/>
+  &nbsp;
+  <img src="./assets/chip-mcp.svg" alt="MCP" height="28"/>
+</p>
 
-Personal site: [lebasupreme.github.io](https://lebasupreme.github.io)
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt=""/>
+</p>
 
-## Experience
+<p align="center">
+  <img src="./assets/title-work.svg" width="100%" alt="Selected work"/>
+</p>
 
-During a 2026 internship at **WIMBEE**, I worked full-stack on a **secure MCP server** (OAuth 2.1, Postgres / PostGIS). In 2025, I built AI agents at **Timeora**. During an exchange at the **University of Portsmouth**, I also trained myself on **NVIDIA NeMo** (self-taught).
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/LeBASupreme/fast-injection-detector">
+        <img src="./assets/card-fast-injection-detector.svg" width="100%" alt="fast-injection-detector — in development"/>
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/LeBASupreme/WW1_Center">
+        <img src="./assets/card-ww1-center.svg" width="100%" alt="WW1 Remembrance Centre"/>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/LeBASupreme/InvoiceMe">
+        <img src="./assets/card-invoiceme.svg" width="100%" alt="InvoiceMe"/>
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/LeBASupreme/OnStage">
+        <img src="./assets/card-onstage.svg" width="100%" alt="OnStage"/>
+      </a>
+    </td>
+  </tr>
+</table>
 
-## Contact
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt=""/>
+</p>
 
-- LinkedIn: [linkedin.com/in/aziz-ben-amor](https://www.linkedin.com/in/aziz-ben-amor)
-- Email: [aziz.ben-amor@outlook.fr](mailto:aziz.ben-amor@outlook.fr)
-- Website: [lebasupreme.github.io](https://lebasupreme.github.io)
+<p align="center">
+  <img src="./assets/title-experience.svg" width="100%" alt="Experience"/>
+</p>
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=LeBASupreme&show_icons=true&theme=transparent&hide_border=true&hide_rank=true" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeBASupreme&layout=compact&theme=transparent&hide_border=true&langs_count=6" alt="Top languages" />
+<p align="center">
+  During a 2026 internship at <strong>WIMBEE</strong>, I worked full-stack on a <strong>secure MCP server</strong> (OAuth 2.1, Postgres / PostGIS).<br/>
+  In 2025, I built AI agents at <strong>Timeora</strong>. During an exchange at the <strong>University of Portsmouth</strong>, I trained myself on <strong>NVIDIA NeMo</strong>.
+</p>
+
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt=""/>
+</p>
+
+<p align="center">
+  <img src="./assets/title-activity.svg" width="100%" alt="Activity"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=LeBASupreme&show_icons=true&bg_color=0A0A0A&title_color=FFFFFF&text_color=A1A1A1&icon_color=FFFFFF&border_color=2A2A2A&hide_border=false&border_radius=0&hide_rank=true" alt="GitHub stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeBASupreme&layout=compact&bg_color=0A0A0A&title_color=FFFFFF&text_color=A1A1A1&border_color=2A2A2A&hide_border=false&border_radius=0&langs_count=6" alt="Top languages"/>
+</p>
+
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt=""/>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/aziz-ben-amor">LinkedIn</a>
+  ·
+  <a href="mailto:aziz.ben-amor@outlook.fr">aziz.ben-amor@outlook.fr</a>
+  ·
+  <a href="https://lebasupreme.github.io">lebasupreme.github.io</a>
 </p>

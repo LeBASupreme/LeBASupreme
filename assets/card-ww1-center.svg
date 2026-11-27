@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="200" viewBox="0 0 620 200" role="img" aria-label="WW1 Remembrance Centre">
+  <style>
+    .in{opacity:0;animation:f .9s ease forwards}
+    .d1{animation-delay:.1s}.d2{animation-delay:.25s}.d3{animation-delay:.4s}
+    @keyframes f{to{opacity:1}}
+  </style>
+  <rect width="620" height="200" fill="#0A0A0A"/>
+  <rect x="1" y="1" width="618" height="198" fill="none" stroke="#2A2A2A" stroke-width="1"/>
+    <text x="32" y="44" font-family="'Geist Mono', 'Courier New', Courier, monospace" font-size="12" fill="#A1A1A1" letter-spacing="2">02</text>
+  <text class="in d1" x="32" y="80" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#FFFFFF" letter-spacing="-0.4">WW1 Remembrance Centre</text>
+  <text class="in d2" x="32" y="114" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#A1A1A1">Full-stack site for the WW1 Remembrance Centre in Portsmouth.</text>
+  <text class="in d3" x="32" y="168" font-family="'Geist Mono', 'Courier New', Courier, monospace" font-size="12" fill="#A1A1A1" letter-spacing="0.6">React  ·  Node.js  ·  PostgreSQL  ·  Stripe</text>
+</svg>
