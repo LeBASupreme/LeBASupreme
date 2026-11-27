@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="48" viewBox="0 0 1280 48" role="img" aria-label="ACTIVITY">
-  <style>
-    .t{opacity:0;animation:f .8s ease .15s forwards}
-    @keyframes f{to{opacity:1}}
-  </style>
-  <text class="t" x="640" y="32" text-anchor="middle" font-family="'Geist Mono', 'Courier New', Courier, monospace" font-size="14" fill="#A1A1A1" letter-spacing="6">ACTIVITY</text>
-</svg>

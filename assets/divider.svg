@@ -1,10 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="36" viewBox="0 0 1280 36" role="img" aria-hidden="true">
-  <style>
-    .draw{stroke-dasharray:420;stroke-dashoffset:420;animation:d 1.4s ease .2s forwards}
-    .tick{opacity:0;animation:f .6s ease .9s forwards}
-    @keyframes d{to{stroke-dashoffset:0}}
-    @keyframes f{to{opacity:1}}
-  </style>
-  <line class="draw" x1="430" y1="18" x2="850" y2="18" stroke="#2A2A2A" stroke-width="1"/>
-  <rect class="tick" x="636" y="14" width="8" height="8" fill="#0A0A0A" stroke="#C8C8C8" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="28" viewBox="0 0 1280 28" role="img" aria-hidden="true">
+  <line x1="200" y1="14" x2="1080" y2="14" stroke="#2A2A2A" stroke-width="1"/>
+  <rect width="28" height="2" y="13" fill="#00E5FF">
+    <animate attributeName="x" values="200;1052;200" dur="4.8s" repeatCount="indefinite"/>
+  </rect>
 </svg>

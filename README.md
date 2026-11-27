@@ -3,9 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2800&pause=800&color=FFFFFF&background=0A0A0A&center=true&vCenter=true&width=720&height=36&lines=Full-stack+developer;AI+agents+builder;LLM+%26+agent+security">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2800&pause=800&color=FFFFFF&background=0A0A0A&center=true&vCenter=true&width=720&height=36&lines=Full-stack+developer;AI+agents+builder;LLM+%26+agent+security" alt="Full-stack developer, AI agents builder, LLM and agent security"/>
-  </a>
+  <img src="./assets/terminal-boot.svg" width="100%" alt="Terminal session: whoami, Aziz Ben Amor, full-stack and AI engineer, open to internship in France, April 2027"/>
 </p>
 
 <p align="center">
@@ -23,6 +21,10 @@
 </p>
 
 <p align="center">
+  <img src="./assets/title-about.svg" width="100%" alt="cat ./about"/>
+</p>
+
+<p align="center">
   L3 student in Ingénierie et Numérique at <strong>EFREI Paris</strong>, graduating in June 2027.<br/>
   I build full-stack products and AI agents, with a focus on <strong>agent security</strong> — prompt injection, tool-output guardrails, and secure MCP.<br/>
   Looking for a <strong>2–4 month internship in France from April 2027</strong> (full-stack, AI engineering, or AI/agent security).
@@ -33,7 +35,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/title-stack.svg" width="100%" alt="Stack"/>
+  <img src="./assets/title-stack.svg" width="100%" alt="ls ./stack"/>
 </p>
 
 <p align="center">
@@ -55,7 +57,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/title-work.svg" width="100%" alt="Selected work"/>
+  <img src="./assets/title-work.svg" width="100%" alt="ls ./selected_work"/>
 </p>
 
 <table width="100%">
@@ -90,7 +92,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/title-experience.svg" width="100%" alt="Experience"/>
+  <img src="./assets/title-experience.svg" width="100%" alt="cat ./experience"/>
 </p>
 
 <p align="center">
@@ -103,16 +105,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/title-activity.svg" width="100%" alt="Activity"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=LeBASupreme&show_icons=true&bg_color=0A0A0A&title_color=FFFFFF&text_color=A1A1A1&icon_color=FFFFFF&border_color=2A2A2A&hide_border=false&border_radius=0&hide_rank=true" alt="GitHub stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeBASupreme&layout=compact&bg_color=0A0A0A&title_color=FFFFFF&text_color=A1A1A1&border_color=2A2A2A&hide_border=false&border_radius=0&langs_count=6" alt="Top languages"/>
-</p>
-
-<p align="center">
-  <img src="./assets/divider.svg" width="100%" alt=""/>
+  <img src="./assets/footer.svg" width="100%" alt="Contact: LinkedIn, email, website. Open to internship in France, April 2027"/>
 </p>
 
 <p align="center">

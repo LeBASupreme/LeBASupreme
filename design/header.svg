@@ -1,40 +1,233 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Aziz Ben Amor — Full-stack and AI Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Aziz Ben Amor — Full-stack and AI Engineer">
   <title>Aziz Ben Amor — Full-stack and AI Engineer</title>
   <style>
-    .fade{opacity:0;animation:f 1.15s ease forwards}
-    .d1{animation-delay:.15s}
-    .d2{animation-delay:.55s}
-    .d3{animation-delay:1.05s}
-    .rule{stroke-dasharray:560;stroke-dashoffset:560;animation:r 1.35s ease .45s forwards}
-    .caret{animation:blink 1.05s steps(1,end) infinite}
-    @keyframes f{to{opacity:1}}
-    @keyframes r{to{stroke-dashoffset:0}}
-    @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+    .crt { animation: crt 7s steps(1,end) infinite; }
+    .scan { animation: scanmove 0.45s linear infinite; }
+    @keyframes scanmove { from { transform: translateY(0); } to { transform: translateY(4px); } }
+    @keyframes crt {
+      0%, 86%, 100% { opacity: 1; }
+      87% { opacity: 0.94; }
+      88% { opacity: 1; }
+      96% { opacity: 0.97; }
+      97% { opacity: 1; }
+    }
+    .glitch-r, .glitch-c { opacity: 0; }
+    .glitch-r { fill: #FF003C; animation: splitR 4.4s steps(1,end) infinite; }
+    .glitch-c { fill: #00E5FF; animation: splitC 4.4s steps(1,end) infinite; }
+    @keyframes splitR {
+      0%, 82%, 100% { opacity: 0; transform: translate(0,0); }
+      83% { opacity: 0.85; transform: translate(-4px, 1px); }
+      85% { opacity: 0.7; transform: translate(5px, -1px); }
+      87% { opacity: 0.8; transform: translate(-2px, 0); }
+      89% { opacity: 0; transform: translate(0,0); }
+    }
+    @keyframes splitC {
+      0%, 82%, 100% { opacity: 0; transform: translate(0,0); }
+      83% { opacity: 0.85; transform: translate(4px, -1px); }
+      85% { opacity: 0.7; transform: translate(-5px, 1px); }
+      87% { opacity: 0.8; transform: translate(3px, 0); }
+      89% { opacity: 0; transform: translate(0,0); }
+    }
+    .gbar { opacity: 0; animation: gbar 4.4s steps(1,end) infinite; }
+    @keyframes gbar {
+      0%, 83%, 90%, 100% { opacity: 0; }
+      84% { opacity: 0.55; }
+      85% { opacity: 0; }
+      87% { opacity: 0.4; }
+      88% { opacity: 0; }
+    }
+    .hx { animation: hx 3.6s steps(1,end) infinite; }
+    @keyframes hx {
+      0%, 70%, 100% { opacity: 1; }
+      72% { opacity: 0.15; }
+      78% { opacity: 1; }
+      90% { opacity: 0.35; }
+      94% { opacity: 1; }
+    }
+    .rule { stroke-dasharray: 520; stroke-dashoffset: 520; animation: rule 1.4s ease 0.35s forwards; }
+    @keyframes rule { to { stroke-dashoffset: 0; } }
+    .fade { opacity: 0; animation: fade 0.9s ease forwards; }
+    .d1 { animation-delay: 0.1s; }
+    .d2 { animation-delay: 0.45s; }
+    .d3 { animation-delay: 0.85s; }
+    @keyframes fade { to { opacity: 1; } }
   </style>
-  <rect width="1280" height="320" fill="#0A0A0A"/>
-  <line x1="106.67" y1="0" x2="106.67" y2="320" stroke="#2A2A2A" stroke-width="1"/>
-  <line x1="213.33" y1="0" x2="213.33" y2="320" stroke="#2A2A2A" stroke-width="1"/>
-  <line x1="320.0" y1="0" x2="320.0" y2="320" stroke="#2A2A2A" stroke-width="1"/>
-  <line x1="426.67" y1="0" x2="426.67" y2="320" stroke="#2A2A2A" stroke-width="1"/>
-  <line x1="533.33" y1="0" x2="533.33" y2="320" stroke="#2A2A2A" stroke-width="1"/>
-  <line x1="640.0" y1="0" x2="640.0" y2="320" stroke="#2A2A2A" stroke-width="1"/>
-  <line x1="746.67" y1="0" x2="746.67" y2="320" stroke="#2A2A2A" stroke-width="1"/>
-  <line x1="853.33" y1="0" x2="853.33" y2="320" stroke="#2A2A2A" stroke-width="1"/>
-  <line x1="960.0" y1="0" x2="960.0" y2="320" stroke="#2A2A2A" stroke-width="1"/>
-  <line x1="1066.67" y1="0" x2="1066.67" y2="320" stroke="#2A2A2A" stroke-width="1"/>
-  <line x1="1173.33" y1="0" x2="1173.33" y2="320" stroke="#2A2A2A" stroke-width="1"/>
-  <rect x="20" y="20" width="1240" height="280" fill="none" stroke="#2A2A2A" stroke-width="1"/>
-  <rect x="28" y="28" width="1224" height="264" fill="none" stroke="#2A2A2A" stroke-width="1"/>
-  <g class="fade d1">
-    <rect x="96" y="104" width="112" height="112" fill="none" stroke="#FFFFFF" stroke-width="1.5"/>
-    <text x="152" y="172" text-anchor="middle" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="44" font-weight="600" fill="#FFFFFF" letter-spacing="-1">AB</text>
+  <defs>
+    <clipPath id="hexclip"><rect x="1000" y="64" width="248" height="236"/></clipPath>
+  </defs>
+  <rect width="1280" height="360" fill="#0A0A0A"/>
+  <g clip-path="url(#hexclip)">
+  <g class="hex" aria-hidden="true">
+<text x="1010" y="72" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#3A3A3A" class="hx" style="animation-delay:1.3s">3E</text>
+<text x="1010" y="85" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">5C</text>
+<text x="1010" y="98" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">92</text>
+<text x="1010" y="111" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">88</text>
+<text x="1010" y="124" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">AB</text>
+<text x="1010" y="137" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">5E</text>
+<text x="1010" y="150" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#00E5FF" class="hx" style="animation-delay:1.3s">36</text>
+<text x="1010" y="163" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">83</text>
+<text x="1010" y="176" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">C2</text>
+<text x="1010" y="189" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#3A3A3A" class="hx" style="animation-delay:0s">2D</text>
+<text x="1010" y="202" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">39</text>
+<text x="1010" y="215" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">20</text>
+<text x="1010" y="228" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#00E5FF" class="hx" style="animation-delay:3.0s">AE</text>
+<text x="1010" y="241" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">AB</text>
+<text x="1010" y="254" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">E6</text>
+<text x="1010" y="267" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#00E5FF" class="hx" style="animation-delay:3.0s">F8</text>
+<text x="1056" y="72" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">84</text>
+<text x="1056" y="85" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">73</text>
+<text x="1056" y="98" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">48</text>
+<text x="1056" y="111" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">D8</text>
+<text x="1056" y="124" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">D0</text>
+<text x="1056" y="137" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#3A3A3A" class="hx" style="animation-delay:0.4s">95</text>
+<text x="1056" y="150" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">8B</text>
+<text x="1056" y="163" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">89</text>
+<text x="1056" y="176" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">37</text>
+<text x="1056" y="189" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#3A3A3A" class="hx" style="animation-delay:0.4s">14</text>
+<text x="1056" y="202" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">98</text>
+<text x="1056" y="215" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">D8</text>
+<text x="1056" y="228" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#3A3A3A" class="hx" style="animation-delay:3.0s">A6</text>
+<text x="1056" y="241" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">AD</text>
+<text x="1056" y="254" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#3A3A3A" class="hx" style="animation-delay:3.0s">15</text>
+<text x="1056" y="267" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#3A3A3A" class="hx" style="animation-delay:0.4s">A6</text>
+<text x="1102" y="72" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">E6</text>
+<text x="1102" y="85" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">35</text>
+<text x="1102" y="98" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#3A3A3A" class="hx" style="animation-delay:2.1s">4F</text>
+<text x="1102" y="111" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">1E</text>
+<text x="1102" y="124" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">62</text>
+<text x="1102" y="137" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">92</text>
+<text x="1102" y="150" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">E0</text>
+<text x="1102" y="163" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">9E</text>
+<text x="1102" y="176" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">6C</text>
+<text x="1102" y="189" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">82</text>
+<text x="1102" y="202" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">88</text>
+<text x="1102" y="215" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">54</text>
+<text x="1102" y="228" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">11</text>
+<text x="1102" y="241" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">34</text>
+<text x="1102" y="254" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">B6</text>
+<text x="1102" y="267" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#00E5FF" class="hx" style="animation-delay:0.8s">9E</text>
+<text x="1148" y="72" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#00E5FF" class="hx" style="animation-delay:3.0s">EE</text>
+<text x="1148" y="85" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">5D</text>
+<text x="1148" y="98" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">ED</text>
+<text x="1148" y="111" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">BA</text>
+<text x="1148" y="124" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">23</text>
+<text x="1148" y="137" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">6F</text>
+<text x="1148" y="150" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">25</text>
+<text x="1148" y="163" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">C9</text>
+<text x="1148" y="176" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">DB</text>
+<text x="1148" y="189" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">81</text>
+<text x="1148" y="202" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">2B</text>
+<text x="1148" y="215" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">D4</text>
+<text x="1148" y="228" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">45</text>
+<text x="1148" y="241" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">3F</text>
+<text x="1148" y="254" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">0C</text>
+<text x="1148" y="267" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">F5</text>
+<text x="1194" y="72" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">B4</text>
+<text x="1194" y="85" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#3A3A3A" class="hx" style="animation-delay:1.3s">6F</text>
+<text x="1194" y="98" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">30</text>
+<text x="1194" y="111" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">6C</text>
+<text x="1194" y="124" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">AA</text>
+<text x="1194" y="137" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">5C</text>
+<text x="1194" y="150" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">71</text>
+<text x="1194" y="163" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">FF</text>
+<text x="1194" y="176" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">0F</text>
+<text x="1194" y="189" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">00</text>
+<text x="1194" y="202" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">39</text>
+<text x="1194" y="215" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">84</text>
+<text x="1194" y="228" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">7B</text>
+<text x="1194" y="241" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">DC</text>
+<text x="1194" y="254" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">AD</text>
+<text x="1194" y="267" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="9" fill="#222222">DA</text>
+</g>
   </g>
-  <text class="fade d1" x="256" y="152" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="56" font-weight="600" fill="#FFFFFF" letter-spacing="-1.2">Aziz Ben Amor</text>
-  <line class="rule" x1="258" y1="176" x2="818" y2="176" stroke="#C8C8C8" stroke-width="1"/>
-  <text class="fade d2" x="258" y="210" font-family="'Geist Mono', 'Courier New', Courier, monospace" font-size="15" fill="#FFFFFF" letter-spacing="3.2">FULL-STACK &amp; AI ENGINEER  ·  LLM SECURITY</text>
-  <g class="fade d3">
-    <text x="258" y="248" font-family="'Geist Mono', 'Courier New', Courier, monospace" font-size="14" fill="#A1A1A1">EFREI Paris · seeking an internship in France from April 2027</text>
-    <rect class="caret" x="812" y="236" width="8" height="16" fill="#FFFFFF"/>
+  <g class="crt">
+    <!-- HUD frame -->
+    <line x1="16" y1="16" x2="36" y2="16" stroke="#00E5FF" stroke-width="1.25" stroke-linecap="square"/>
+<line x1="16" y1="16" x2="16" y2="36" stroke="#00E5FF" stroke-width="1.25" stroke-linecap="square"/>
+<line x1="1264" y1="16" x2="1244" y2="16" stroke="#00E5FF" stroke-width="1.25" stroke-linecap="square"/>
+<line x1="1264" y1="16" x2="1264" y2="36" stroke="#00E5FF" stroke-width="1.25" stroke-linecap="square"/>
+<line x1="16" y1="344" x2="36" y2="344" stroke="#00E5FF" stroke-width="1.25" stroke-linecap="square"/>
+<line x1="16" y1="344" x2="16" y2="324" stroke="#00E5FF" stroke-width="1.25" stroke-linecap="square"/>
+<line x1="1264" y1="344" x2="1244" y2="344" stroke="#00E5FF" stroke-width="1.25" stroke-linecap="square"/>
+<line x1="1264" y1="344" x2="1264" y2="324" stroke="#00E5FF" stroke-width="1.25" stroke-linecap="square"/>
+    <line x1="16" y1="44" x2="1264" y2="44" stroke="#2A2A2A" stroke-width="1"/>
+    <line x1="16" y1="316" x2="1264" y2="316" stroke="#2A2A2A" stroke-width="1"/>
+    <text x="28" y="36" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="11" fill="#8A8A8A" letter-spacing="1.6">SYS :: PROFILE</text>
+    <text x="1252" y="36" text-anchor="end" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="11" fill="#8A8A8A" letter-spacing="1.6">LOC :: PARIS</text>
+    <text x="28" y="338" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="11" fill="#8A8A8A" letter-spacing="1.6">EFREI PARIS</text>
+    <text x="1252" y="338" text-anchor="end" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="11" fill="#00E5FF" letter-spacing="1.6">APR_2027</text>
+
+    <!-- pixel monogram -->
+    <g class="fade d1">
+      <line x1="42" y1="122" x2="50" y2="122" stroke="#2A2A2A" stroke-width="1" stroke-linecap="square"/>
+<line x1="42" y1="122" x2="42" y2="130" stroke="#2A2A2A" stroke-width="1" stroke-linecap="square"/>
+<line x1="176" y1="122" x2="168" y2="122" stroke="#2A2A2A" stroke-width="1" stroke-linecap="square"/>
+<line x1="176" y1="122" x2="176" y2="130" stroke="#2A2A2A" stroke-width="1" stroke-linecap="square"/>
+<line x1="42" y1="218" x2="50" y2="218" stroke="#2A2A2A" stroke-width="1" stroke-linecap="square"/>
+<line x1="42" y1="218" x2="42" y2="210" stroke="#2A2A2A" stroke-width="1" stroke-linecap="square"/>
+<line x1="176" y1="218" x2="168" y2="218" stroke="#2A2A2A" stroke-width="1" stroke-linecap="square"/>
+<line x1="176" y1="218" x2="176" y2="210" stroke="#2A2A2A" stroke-width="1" stroke-linecap="square"/>
+      <rect x="66" y="136" width="8" height="8" fill="#FFFFFF"/>
+<rect x="76" y="136" width="8" height="8" fill="#FFFFFF"/>
+<rect x="86" y="136" width="8" height="8" fill="#FFFFFF"/>
+<rect x="56" y="146" width="8" height="8" fill="#FFFFFF"/>
+<rect x="96" y="146" width="8" height="8" fill="#FFFFFF"/>
+<rect x="56" y="156" width="8" height="8" fill="#FFFFFF"/>
+<rect x="96" y="156" width="8" height="8" fill="#FFFFFF"/>
+<rect x="56" y="166" width="8" height="8" fill="#FFFFFF"/>
+<rect x="66" y="166" width="8" height="8" fill="#FFFFFF"/>
+<rect x="76" y="166" width="8" height="8" fill="#FFFFFF"/>
+<rect x="86" y="166" width="8" height="8" fill="#FFFFFF"/>
+<rect x="96" y="166" width="8" height="8" fill="#FFFFFF"/>
+<rect x="56" y="176" width="8" height="8" fill="#FFFFFF"/>
+<rect x="96" y="176" width="8" height="8" fill="#FFFFFF"/>
+<rect x="56" y="186" width="8" height="8" fill="#FFFFFF"/>
+<rect x="96" y="186" width="8" height="8" fill="#FFFFFF"/>
+<rect x="56" y="196" width="8" height="8" fill="#FFFFFF"/>
+<rect x="96" y="196" width="8" height="8" fill="#FFFFFF"/>
+<rect x="114" y="136" width="8" height="8" fill="#FFFFFF"/>
+<rect x="124" y="136" width="8" height="8" fill="#FFFFFF"/>
+<rect x="134" y="136" width="8" height="8" fill="#FFFFFF"/>
+<rect x="144" y="136" width="8" height="8" fill="#FFFFFF"/>
+<rect x="114" y="146" width="8" height="8" fill="#FFFFFF"/>
+<rect x="154" y="146" width="8" height="8" fill="#FFFFFF"/>
+<rect x="114" y="156" width="8" height="8" fill="#FFFFFF"/>
+<rect x="154" y="156" width="8" height="8" fill="#FFFFFF"/>
+<rect x="114" y="166" width="8" height="8" fill="#FFFFFF"/>
+<rect x="124" y="166" width="8" height="8" fill="#FFFFFF"/>
+<rect x="134" y="166" width="8" height="8" fill="#FFFFFF"/>
+<rect x="144" y="166" width="8" height="8" fill="#FFFFFF"/>
+<rect x="114" y="176" width="8" height="8" fill="#FFFFFF"/>
+<rect x="154" y="176" width="8" height="8" fill="#FFFFFF"/>
+<rect x="114" y="186" width="8" height="8" fill="#FFFFFF"/>
+<rect x="154" y="186" width="8" height="8" fill="#FFFFFF"/>
+<rect x="114" y="196" width="8" height="8" fill="#FFFFFF"/>
+<rect x="124" y="196" width="8" height="8" fill="#FFFFFF"/>
+<rect x="134" y="196" width="8" height="8" fill="#FFFFFF"/>
+<rect x="144" y="196" width="8" height="8" fill="#FFFFFF"/>
+    </g>
+
+    <!-- name + RGB split -->
+    <g class="fade d1" transform="translate(230,168)">
+      <text class="glitch-r" x="0" y="0" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="48" font-weight="700" letter-spacing="3">AZIZ BEN AMOR</text>
+      <text class="glitch-c" x="0" y="0" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="48" font-weight="700" letter-spacing="3">AZIZ BEN AMOR</text>
+      <text fill="#FFFFFF" x="0" y="0" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="48" font-weight="700" letter-spacing="3">AZIZ BEN AMOR</text>
+      <rect class="gbar" x="148" y="-20" width="110" height="5" fill="#00E5FF"/>
+    </g>
+
+    <line class="rule" x1="230" y1="186" x2="660" y2="186" stroke="#C8C8C8" stroke-width="1"/>
+    <text class="fade d2" x="230" y="216" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="14" fill="#FFFFFF" letter-spacing="2.4">FULL-STACK &amp; AI ENGINEER  //  LLM SECURITY</text>
+    <g class="fade d3">
+      <text x="230" y="248" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="13" fill="#8A8A8A" letter-spacing="0.6">seeking an internship in France from April 2027</text>
+      <rect class="caret" x="632.1" y="236" width="8" height="14" fill="#00E5FF">
+        <animate attributeName="opacity" values="1;0;1" dur="1.05s" repeatCount="indefinite"/>
+      </rect>
+    </g>
   </g>
-  <text class="fade d3" x="1184" y="268" text-anchor="end" font-family="'Geist Mono', 'Courier New', Courier, monospace" font-size="13" fill="#A1A1A1">Paris</text>
+    <defs>
+    <pattern id="scan" width="1280" height="4" patternUnits="userSpaceOnUse">
+      <rect width="1280" height="1" fill="#000000" opacity="0.45"/>
+    </pattern>
+  </defs>
+  <rect class="scan" x="0" y="0" width="1280" height="360" fill="url(#scan)" opacity="0.55"/>
 </svg>

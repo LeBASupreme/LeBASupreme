@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="44" viewBox="0 0 1280 44" role="img" aria-label="cat ./about">
+  <style>
+    .t { opacity: 0; animation: fade 0.7s ease 0.1s forwards; }
+    @keyframes fade { to { opacity: 1; } }
+  </style>
+  <g class="t">
+    <text x="577.0" y="30" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="15" fill="#00E5FF">$</text>
+    <text x="596.0" y="30" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="15" fill="#FFFFFF" letter-spacing="0.8">cat ./about</text>
+    <rect x="711.0" y="16" width="7" height="14" fill="#00E5FF">
+      <animate attributeName="opacity" values="1;0;1" dur="1.05s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

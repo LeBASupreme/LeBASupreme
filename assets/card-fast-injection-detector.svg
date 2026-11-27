@@ -1,14 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="620" height="200" viewBox="0 0 620 200" role="img" aria-label="fast-injection-detector">
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="220" viewBox="0 0 620 220" role="img" aria-label="fast-injection-detector — in development">
   <style>
-    .in{opacity:0;animation:f .9s ease forwards}
-    .d1{animation-delay:.1s}.d2{animation-delay:.25s}.d3{animation-delay:.4s}
-    @keyframes f{to{opacity:1}}
+    .in { opacity: 0; animation: fade 0.8s ease forwards; }
+    .d1 { animation-delay: 0.12s; }
+    .d2 { animation-delay: 0.28s; }
+    .d3 { animation-delay: 0.44s; }
+    @keyframes fade { to { opacity: 1; } }
   </style>
-  <rect width="620" height="200" fill="#0A0A0A"/>
-  <rect x="1" y="1" width="618" height="198" fill="none" stroke="#2A2A2A" stroke-width="1"/>
-    <rect x="28" y="24" width="150" height="22" fill="none" stroke="#FFFFFF" stroke-width="1"/>
-    <text x="103" y="40" text-anchor="middle" font-family="'Geist Mono', 'Courier New', Courier, monospace" font-size="10" fill="#FFFFFF" letter-spacing="1.5">IN DEVELOPMENT</text>
-  <text class="in d1" x="32" y="86" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#FFFFFF" letter-spacing="-0.4">fast-injection-detector</text>
-  <text class="in d2" x="32" y="118" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#A1A1A1">CPU-optimized prompt-injection detector (DeBERTa-v3, ONNX, int8).</text>
-  <text class="in d3" x="32" y="168" font-family="'Geist Mono', 'Courier New', Courier, monospace" font-size="12" fill="#A1A1A1" letter-spacing="0.6">Python  ·  ONNX  ·  Transformers</text>
+  <rect width="620" height="220" fill="#0A0A0A"/>
+  <rect x="8" y="8" width="604" height="204" fill="#111111" stroke="#2A2A2A" stroke-width="1"/>
+  <line x1="8" y1="8" x2="18" y2="8" stroke="#00E5FF" stroke-width="1.1" stroke-linecap="square"/>
+<line x1="8" y1="8" x2="8" y2="18" stroke="#00E5FF" stroke-width="1.1" stroke-linecap="square"/>
+<line x1="612" y1="8" x2="602" y2="8" stroke="#00E5FF" stroke-width="1.1" stroke-linecap="square"/>
+<line x1="612" y1="8" x2="612" y2="18" stroke="#00E5FF" stroke-width="1.1" stroke-linecap="square"/>
+<line x1="8" y1="212" x2="18" y2="212" stroke="#00E5FF" stroke-width="1.1" stroke-linecap="square"/>
+<line x1="8" y1="212" x2="8" y2="202" stroke="#00E5FF" stroke-width="1.1" stroke-linecap="square"/>
+<line x1="612" y1="212" x2="602" y2="212" stroke="#00E5FF" stroke-width="1.1" stroke-linecap="square"/>
+<line x1="612" y1="212" x2="612" y2="202" stroke="#00E5FF" stroke-width="1.1" stroke-linecap="square"/>
+  <rect x="8" y="8" width="604" height="36" fill="#0A0A0A" stroke="#2A2A2A" stroke-width="1"/>
+  <text x="24" y="32" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="12" fill="#8A8A8A" letter-spacing="1.2">FILE 01</text>
+      <rect x="474.7" y="22" width="125.3" height="20" fill="none" stroke="#00E5FF" stroke-width="1"/>
+    <text x="537.3" y="36" text-anchor="middle" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="11" fill="#00E5FF" letter-spacing="1.0">IN_DEVELOPMENT</text>
+  <text class="in d1" x="24" y="92" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="22" font-weight="600" fill="#FFFFFF">fast-injection-detector</text>
+  <text class="in d2" x="24" y="126" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="14" fill="#8A8A8A">CPU-optimized prompt-injection detector (DeBERTa-v3, ONNX, int8).</text>
+  <text class="in d3" x="24" y="186" font-family="'IBM Plex Mono', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', Courier, monospace" font-size="13" fill="#8A8A8A" letter-spacing="0.4">Python  ·  ONNX  ·  Transformers</text>
 </svg>
