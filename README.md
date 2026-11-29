@@ -63,20 +63,20 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/LeBASupreme/fast-injection-detector">
-        <img src="./assets/card-fast-injection-detector.svg" width="100%" alt="fast-injection-detector — in development"/>
+      <a href="https://github.com/LeBASupreme/mcp-scanner">
+        <img src="./assets/card-mcp-scanner.svg" width="100%" alt="mcp-scanner"/>
       </a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/LeBASupreme/WW1_Center">
-        <img src="./assets/card-ww1-center.svg" width="100%" alt="WW1 Remembrance Centre"/>
+      <a href="https://github.com/LeBASupreme/fast-injection-detector">
+        <img src="./assets/card-fast-injection-detector.svg" width="100%" alt="fast-injection-detector — in development"/>
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/LeBASupreme/InvoiceMe">
-        <img src="./assets/card-invoiceme.svg" width="100%" alt="InvoiceMe"/>
+      <a href="https://github.com/LeBASupreme/WW1_Center">
+        <img src="./assets/card-ww1-center.svg" width="100%" alt="WW1 Remembrance Centre"/>
       </a>
     </td>
     <td width="50%" valign="top">
